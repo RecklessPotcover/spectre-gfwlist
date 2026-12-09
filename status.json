@@ -1,7 +1,7 @@
 {
   "upstream_url": "https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt",
   "upstream_last_modified": "2026-12-04T09:44:13+00:00",
-  "checked_at": "2026-12-08T11:55:05.152459+00:00",
+  "checked_at": "2026-12-09T12:54:43.101768+00:00",
   "upstream_autoproxy_checksum": "TpLu2+FBSg6KCdVYCeJZmA",
   "upstream_sha256": "4917c5853f24b12c74a970137744d2aaa6aa3bbc4f2ea7ab63d5cba4891042df",
   "rules_sha256": "4e35a57d1f7f4b8c47099c41df0f50545a31d2550d08b025279f76de8566f87c",
