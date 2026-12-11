@@ -571,6 +571,7 @@ DOMAIN-SUFFIX,business-humanrights.org,PROXY
 DOMAIN-SUFFIX,business.page,PROXY
 DOMAIN-SUFFIX,businessinsider.com,PROXY
 DOMAIN-SUFFIX,businesstoday.com.tw,PROXY
+DOMAIN-SUFFIX,buygpt.pro,PROXY
 DOMAIN-SUFFIX,buzzorange.com,PROXY
 DOMAIN-SUFFIX,buzzsprout.com,PROXY
 DOMAIN-SUFFIX,bvpn.com,PROXY
@@ -813,6 +814,7 @@ DOMAIN-SUFFIX,codeshare.io,PROXY
 DOMAIN-SUFFIX,codeskulptor.org,PROXY
 DOMAIN-SUFFIX,cofacts.tw,PROXY
 DOMAIN-SUFFIX,coffeemanga.to,PROXY
+DOMAIN-SUFFIX,cohere.com,PROXY
 DOMAIN-SUFFIX,coinbase.com,PROXY
 DOMAIN-SUFFIX,coinbene.com,PROXY
 DOMAIN-SUFFIX,coinex.com,PROXY
