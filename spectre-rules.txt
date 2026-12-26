@@ -4101,6 +4101,7 @@ DOMAIN-SUFFIX,weights.com,PROXY
 DOMAIN-SUFFIX,weijingsheng.org,PROXY
 DOMAIN-SUFFIX,weiming.info,PROXY
 DOMAIN,weisuo.ws,PROXY
+DOMAIN-SUFFIX,welib.gl,PROXY
 DOMAIN-SUFFIX,welt.de,PROXY
 DOMAIN,wemigrate.org,PROXY
 DOMAIN-SUFFIX,wengewang.org,PROXY
